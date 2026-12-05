@@ -1,0 +1,2 @@
+# YouTube Homepage Filter
+Download the repository ZIP, extract it, open `vivaldi://extensions`, enable Developer mode and select Load unpacked. Choose the extracted folder containing manifest.json. Reload YouTube. Right-click a homepage video to block it or its channel, or select similar-title phrases. Click the extension icon to manage rules and history. All data stays local. Filtering is limited to the homepage; full descriptions are not fetched. YouTube layout changes may require updates.
